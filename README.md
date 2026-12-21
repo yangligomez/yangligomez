@@ -12,6 +12,7 @@ Desarrollador de software en formación en la **Universidad del Valle** (Colombi
 - **[Analizador de complejidad](https://github.com/yangligomez/analizador_complejidad)**: estima la complejidad de código JavaScript, de O(1) a O(2ⁿ), a partir de 20 características del código; incluye una red neuronal implementada desde cero y pruebas automáticas.
 - **[Bitácora: juego de plataformas](https://yangligomez.github.io/juego_bitacora/)**: juego en HTML5 Canvas con 10 niveles, jugable en computador y celular. ([código](https://github.com/yangligomez/juego_bitacora))
 
-### 📫 Contacto
+### 📫 Contacto 3104947070 
+yangligomezuribe0@gmail.com
 
-[korteza.netlify.app](https://korteza.netlify.app)
+
